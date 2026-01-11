@@ -1,0 +1,13 @@
+Metric,Value
+Total Training Images,6552
+Total Validation Images,818
+Unique Training Classes,102
+Unique Validation Classes,102
+Image Shape,"(64, 64, 3)"
+Pixel Value Range,"[0.000, 1.000]"
+Mean Brightness,0.3666
+Mean Contrast,0.2481
+"RGB Means (R,G,B)","(0.4353, 0.3773, 0.2872)"
+Most Common Class,51 (206 images)
+Least Common Class,1 (27 images)
+Max/Min Class Ratio,7.6x
